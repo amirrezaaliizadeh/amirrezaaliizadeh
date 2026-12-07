@@ -4,8 +4,11 @@
 
 <h3 align="center">MSc student in Marketing and Global Management · Consumer behavior researcher</h3>
 
+<p align="center">امیررضا علیزاده · Amirreza Alizadeh</p>
+
 <p align="center">
   <a href="https://amirrezaalizadeh.com"><img src="https://img.shields.io/badge/Website-amirrezaalizadeh.com-0d5a40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://amirrezaalizadeh.com/podcast/"><img src="https://img.shields.io/badge/Podcast-Sinekhiz-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Podcast"></a>
   <a href="https://www.linkedin.com/in/amirreza-alizadeh"><img src="https://img.shields.io/badge/LinkedIn-Amirreza_Alizadeh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/amirreza_aliizadeh"><img src="https://img.shields.io/badge/Instagram-@amirreza__aliizadeh-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="https://orcid.org/0009-0006-1258-8958"><img src="https://img.shields.io/badge/ORCID-0009--0006--1258--8958-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
